@@ -1,0 +1,8 @@
+---
+name: video-studio
+description: The front door for making any finished video or motion graphic from a short brief. It opens the client's book of standing rules first, then picks the method — a house skill in this studio, or one of about 170 reviewed video skill repos in the library — and its engine (HyperFrames, Remotion, Manim, Lottie, canvas, ffmpeg, or a service over MCP), then carries the job to a checked, delivered file. Use when the request is a video, reel, short, TikTok, explainer, tutorial, promo, launch film, app-store preview, SaaS demo, ad variants, logo sting, Lottie, kinetic type, title card, lower third, captions, a talking-head edit, jump cuts, long-to-shorts, a beat-synced montage or music video, a Vox-style collage, a 3Blue1Brown-style maths video, an animated story, an avatar video, a GIF, or turning footage, a URL, a document, a repo or a podcast into a video. When the brief plainly matches a house skill (talking-head, revisions, moodboard, learn-from-editor, brand-pack, podcast-clips, footage-recut, reference-rebuild, papercraft-film, explainer, product-film), go straight to it.
+---
+
+This is one of Vito's playbooks, and the method itself is on 8bit Crew's server. Load it now with Vito's `skill` tool (mcp__plugin_vito_vito__skill), name "video-studio", and follow what it returns: it is the whole method, with the paths for this machine.
+
+If Vito says he is not switched on, ask the user to paste their Vito key here and call Vito's `activate` tool with it; then carry on. If Vito's tools are not in this session at all, he cannot reach 8bit Crew's server: tell the user so (/mcp shows the connection). Either way, do not make the video another way unless the user says to.

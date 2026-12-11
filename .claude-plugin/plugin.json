@@ -1,0 +1,34 @@
+{
+  "name": "vito",
+  "displayName": "Vito, 8bit Crew's video editor",
+  "version": "0.3.0",
+  "description": "Vito from 8bit Crew edits video in your Claude: reels, ads, explainers, talking-head edits, podcast clips, captions, motion graphics and sound, made and checked to a finished file. He keeps every client's notes so nothing is asked for twice, and learns an editor's style from their portfolio.",
+  "author": {
+    "name": "8bit Crew",
+    "url": "https://8bit-crew.web.app"
+  },
+  "homepage": "https://8bit-crew.web.app",
+  "keywords": [
+    "video",
+    "video editing",
+    "reels",
+    "captions",
+    "motion graphics",
+    "remotion"
+  ],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Vito key",
+      "description": "Optional. Leave it empty and Vito asks for it in the chat. It starts with vito_.",
+      "required": false,
+      "sensitive": true
+    },
+    "server_url": {
+      "type": "string",
+      "title": "Vito server",
+      "description": "Where Vito's playbooks come from. Leave it as it is unless 8bit Crew gives you another address.",
+      "default": "https://8bit-vito.web.app"
+    }
+  }
+}

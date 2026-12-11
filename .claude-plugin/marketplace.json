@@ -1,0 +1,12 @@
+{
+  "name": "8bit-crew",
+  "owner": { "name": "8bit Crew", "url": "https://8bit-crew.web.app" },
+  "description": "8bit Crew's plugins for Claude Code.",
+  "plugins": [
+    {
+      "name": "vito",
+      "source": "./",
+      "description": "Vito, 8bit Crew's video editor: edits, reels, captions, motion graphics and sound, with a key from 8bit Crew."
+    }
+  ]
+}

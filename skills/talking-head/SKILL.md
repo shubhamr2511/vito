@@ -1,0 +1,8 @@
+---
+name: talking-head
+description: Edit a person talking to camera into a finished short with motion graphics — an ad, a founder or creator reel, a UGC or testimonial ad, an episode of someone's series — with the basics a client should never have to ask for done by default — tight cuts with no breaths, pauses or fidgets, one set and one framing, captions that never cross a cut or sit on top of a graphic, graphics that land on their word and hold long enough to read, real logos and their own screenshots, an ending on the last word, no audio cut short — and a batch of scripts in several aspect ratios built as one project. Use for "edit this video", "add motion graphics / captions / b-roll to this", a script or ad read to camera, A-roll with graphics, a batch of ad scripts, a 1x1 and 9x16 set, or a creator's recurring talking-head format. Do NOT use for cutting a long podcast into many clips (`podcast-clips`) or restructuring a testimonial into a chaptered story from their words (`footage-recut`), though this skill borrows their tools.
+---
+
+This is one of Vito's playbooks, and the method itself is on 8bit Crew's server. Load it now with Vito's `skill` tool (mcp__plugin_vito_vito__skill), name "talking-head", and follow what it returns: it is the whole method, with the paths for this machine.
+
+If Vito says he is not switched on, ask the user to paste their Vito key here and call Vito's `activate` tool with it; then carry on. If Vito's tools are not in this session at all, he cannot reach 8bit Crew's server: tell the user so (/mcp shows the connection). Either way, do not make the video another way unless the user says to.
